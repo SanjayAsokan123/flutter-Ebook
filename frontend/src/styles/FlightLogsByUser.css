@@ -1,0 +1,56 @@
+.flight-logs-by-user-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: 'Arial', sans-serif;
+  background-color: #f9f9f9;
+  min-height: 100vh;
+}
+
+.flight-logs-by-user-header {
+  text-align: center;
+  color: #333;
+  margin-bottom: 30px;
+  font-size: 2.5em;
+  font-weight: bold;
+}
+
+.loading-message,
+.error-message,
+.no-data-message {
+  text-align: center;
+  font-size: 1.2em;
+  color: #666;
+  margin-top: 50px;
+}
+
+.error-message {
+  color: #d9534f;
+}
+
+.flight-log-card {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+  padding: 20px;
+  transition: transform 0.2s;
+}
+
+.flight-log-card:hover {
+  transform: translateY(-5px);
+}
+
+.flight-log-strong {
+  font-weight: bold;
+  color: #007bff;
+}
+
+.flight-log-br {
+  margin-bottom: 8px;
+}
+
+.flight-log-user {
+  color: #666;
+  font-style: italic;
+}

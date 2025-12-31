@@ -1,0 +1,58 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.center-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1976d2, #64b5f6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  background: white;
+  padding: 32px;
+  border-radius: 16px;
+  width: 360px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+.icon {
+  font-size: 48px;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+}
+
+.btn {
+  display: block;
+  padding: 12px;
+  margin-top: 12px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: white;
+}
+
+.primary {
+  background: #1976d2;
+}
+
+.secondary {
+  background: #555;
+}
+
+.error {
+  color: red;
+  margin-bottom: 10px;
+}
+
+.checkbox {
+  text-align: left;
+  font-size: 14px;
+}

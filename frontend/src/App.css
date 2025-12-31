@@ -1,0 +1,47 @@
+.auth-container,
+.welcome-container,
+.page-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(#1976d2, #64b5f6);
+}
+
+.auth-card,
+.welcome-card,
+.page-card {
+  background: #fff;
+  padding: 32px;
+  border-radius: 16px;
+  width: 360px;
+  text-align: center;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+}
+
+button,
+.primary-btn,
+.secondary-btn {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin-top: 12px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: white;
+  background: #1976d2;
+}
+
+.secondary-btn {
+  background: #555;
+}
+
+.error {
+  color: red;
+  margin-bottom: 10px;
+}

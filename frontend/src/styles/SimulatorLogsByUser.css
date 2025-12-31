@@ -1,0 +1,86 @@
+.simulator-logs-by-user-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: 'Arial', sans-serif;
+  background-color: #f9f9f9;
+  min-height: 100vh;
+}
+
+.simulator-logs-by-user-header {
+  text-align: center;
+  color: #333;
+  margin-bottom: 30px;
+  font-size: 2.5em;
+  font-weight: bold;
+}
+
+.loading-message,
+.error-message,
+.no-data-message {
+  text-align: center;
+  font-size: 1.2em;
+  color: #666;
+  margin-top: 50px;
+}
+
+.error-message {
+  color: #d9534f;
+}
+
+.simulator-log-card {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+  padding: 20px;
+  transition: transform 0.2s;
+}
+
+.simulator-log-card:hover {
+  transform: translateY(-5px);
+}
+
+.simulator-log-header {
+  margin-bottom: 15px;
+  color: #28a745;
+  font-size: 1.2em;
+}
+
+.simulator-log-user {
+  color: #666;
+  font-style: italic;
+  margin-bottom: 15px;
+}
+
+.exercises-table {
+  width: 100%;
+  border-collapse: collapse;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  background-color: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.exercises-table th,
+.exercises-table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.exercises-table th {
+  background-color: #28a745;
+  color: white;
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 0.8em;
+}
+
+.exercises-table tr:nth-child(even) {
+  background-color: #f8f9fa;
+}
+
+.exercises-table tr:hover {
+  background-color: #e9ecef;
+}

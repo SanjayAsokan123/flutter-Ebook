@@ -1,0 +1,69 @@
+/* UserDocument.css */
+.user-document {
+  padding: 20px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.user-document h1 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.user-document form {
+  margin-bottom: 20px;
+}
+
+.user-document select, .user-document input[type="file"] {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.user-document button {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.user-document button:hover {
+  background: #0056b3;
+}
+
+.user-document ul {
+  list-style: none;
+  padding: 0;
+}
+
+.user-document li {
+  background: #f9f9f9;
+  margin-bottom: 10px;
+  padding: 15px;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+}
+
+.user-document li p {
+  margin: 5px 0;
+}
+
+.user-document a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.user-document a:hover {
+  text-decoration: underline;
+}
+
+.loading-message, .error-message {
+  text-align: center;
+  padding: 20px;
+  font-size: 18px;
+}
