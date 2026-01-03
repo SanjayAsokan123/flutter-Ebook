@@ -89,35 +89,46 @@ export default {
     registerUser: async (_, { input }) => {
       try {
         // Check if user already exists
-        const existingUser = await User.findOne({ 
-          $or: [
-            { email: input.email },
-            { firebaseUID: input.firebaseUID }
-          ]
-        });
+  const existingUser = await User.findOne({
+  $or: [
+    { email: input.email },
+    { firebaseUid: input.firebaseUID }
+  ]
+});
 
-        if (existingUser) {
-          throw new Error('User already exists with this email or Firebase UID');
-        }
+if (existingUser) {
+  throw new Error('User already exists with this email or Firebase UID');
+}
 
-        const user = new User({
-          ...input,
-          lastUpdated: new Date(),
-        });
+const user = new User({
+  name: input.name,
+  email: input.email,
+  phone: input.phone,
+  role: input.role,
+  specialization: input.specialization,
+  photoURL: input.photoURL,
+  firebaseUid: input.firebaseUID, // 👈 explicit mapping
+  lastUpdated: new Date(),
+});
+
 
         await user.save();
 
         // Also create user in Firestore for real-time sync
         if (input.firebaseUID) {
-          await firestore.collection('users').doc(input.firebaseUID).set({
-            name: input.name,
-            email: input.email,
-            phone: input.phone,
-            role: input.role,
-            specialization: input.specialization,
-            photoURL: input.photoURL,
-            createdAt: new Date().toISOString(),
-          });
+          await firestore.collection('users').doc(input.firebaseUID).set(
+  {
+    name: input.name,
+    email: input.email,
+    phone: input.phone,
+    role: input.role,
+    specialization: input.specialization,
+    photoURL: input.photoURL,
+    createdAt: new Date().toISOString(),
+  },
+  { merge: true }
+);
+
         }
 
         return user;
